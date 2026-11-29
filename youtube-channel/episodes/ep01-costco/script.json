@@ -1,0 +1,734 @@
+{
+ "title": "How Costco Makes Billions Selling Stuff at Almost No Profit",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 0.92,
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "pricetag",
+   "props": {
+    "icon": "hotdog",
+    "price": "$1.50",
+    "label": "Hot dog + soda",
+    "yearFrom": 1985,
+    "yearTo": 2026,
+    "inflated": "$4.50+",
+    "notes": [
+     {
+      "beat": 1,
+      "kind": "counter"
+     },
+     {
+      "beat": 2,
+      "text": "Inflation-adjusted: $4.50+",
+      "color": "red"
+     },
+     {
+      "beat": 3,
+      "stamp": "LOSS LEADER"
+     }
+    ]
+   },
+   "beats": [
+    "In 1985, Costco started selling a hot dog and a soda for a dollar fifty.",
+    "More than forty years later, the price is exactly the same.",
+    "Adjusted for inflation, that combo should cost more than four dollars today.",
+    "Costco loses money on deals like this. And it doesn't care."
+   ]
+  },
+  {
+   "id": "paradox",
+   "type": "kinetic",
+   "props": {
+    "lines": [
+     "Here's the *strange* part.",
+     "Costco made *$9.2 billion* in profit.",
+     "But on what it sells, it earns *almost nothing.*"
+    ]
+   },
+   "beats": [
+    "Because here's the strange part.",
+    "In its 2026 fiscal year, Costco made more than nine billion dollars in profit.",
+    "But on the products it actually sells, it earns almost nothing."
+   ]
+  },
+  {
+   "id": "sales",
+   "type": "bignum",
+   "props": {
+    "value": 297,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "Net sales, fiscal 2026",
+    "sub": "For every $1 you spend...",
+    "sub2": "Costco keeps about 3¢",
+    "coin": true
+   },
+   "beats": [
+    "That same year, Costco sold almost three hundred billion dollars worth of stuff.",
+    "But for every dollar you spend there, Costco keeps only about three cents as profit.",
+    "That's a tiny margin for one of the most valuable retailers on the planet."
+   ]
+  },
+  {
+   "id": "question",
+   "type": "kinetic",
+   "props": {
+    "icon": "wallet",
+    "lines": [
+     "So where does the *money* come from?",
+     "It's hiding in your *wallet.*"
+    ]
+   },
+   "beats": [
+    "So where does the money really come from?",
+    "The answer is hiding in your wallet."
+   ]
+  },
+  {
+   "id": "promise",
+   "type": "kinetic",
+   "props": {
+    "icon": "search",
+    "lines": [
+     "*8* hidden strategies.",
+     "Hiding in *plain sight.*"
+    ]
+   },
+   "beats": [
+    "In this video, we'll uncover the eight hidden strategies that turn a store with almost no profit margin into a money machine.",
+    "And once you see them, you'll never walk into a Costco the same way again."
+   ]
+  },
+  {
+   "id": "history",
+   "type": "years",
+   "props": {
+    "points": [
+     {
+      "year": 1976,
+      "label": "Price Club opens",
+      "sub": "San Diego"
+     },
+     {
+      "year": 1983,
+      "label": "First Costco",
+      "sub": "Seattle"
+     },
+     {
+      "year": 1993,
+      "label": "Merges with Price Club",
+      "sub": ""
+     },
+     {
+      "year": 2026,
+      "label": "939 warehouses",
+      "sub": "worldwide"
+     }
+    ],
+    "at": [
+     [
+      0,
+      0.55
+     ],
+     [
+      2,
+      0.4
+     ],
+     [
+      3,
+      0.05
+     ],
+     [
+      3,
+      0.55
+     ]
+    ]
+   },
+   "beats": [
+    "To understand how this machine works, we need to go back to 1976.",
+    "That year, a businessman named Sol Price opened Price Club in San Diego. A giant warehouse, where only paying members could shop.",
+    "One of the people who learned the business from him was Jim Sinegal. In 1983, Sinegal and Jeff Brotman opened the first Costco warehouse, in Seattle.",
+    "Ten years later, Costco merged with Price Club. And today, the company runs more than nine hundred warehouses around the world."
+   ]
+  },
+  {
+   "id": "ch1",
+   "type": "chapter",
+   "props": {
+    "num": 1,
+    "title": "The Membership Machine",
+    "icon": "card"
+   },
+   "beats": [
+    "Part one. The membership machine."
+   ]
+  },
+  {
+   "id": "fees",
+   "type": "bignum",
+   "props": {
+    "value": 5.9,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "Membership fees, per year",
+    "sub": "Earned before you buy",
+    "sub2": "a single thing",
+    "icon": "card"
+   },
+   "beats": [
+    "Every year, Costco collects almost six billion dollars just from membership fees.",
+    "That's money it earns before you buy a single thing."
+   ]
+  },
+  {
+   "id": "share",
+   "type": "donut",
+   "props": {
+    "percent": 64,
+    "label": "of Costco's profit",
+    "caption": "≈ equal to membership fees",
+    "left": "Groceries pay the bills",
+    "right": "Memberships make the profit"
+   },
+   "beats": [
+    "And that number is equal to almost two thirds of the company's entire profit.",
+    "In other words, the groceries pay the bills.",
+    "The memberships make the profit."
+   ]
+  },
+  {
+   "id": "members",
+   "type": "dots",
+   "props": {
+    "big": "84.1M",
+    "bigLabel": "paid members",
+    "percent": 92,
+    "pctLabel": "renew every year (US & Canada)"
+   },
+   "beats": [
+    "More than eighty four million people pay for a Costco membership.",
+    "And in the US and Canada, more than ninety two percent of them renew, every single year."
+   ]
+  },
+  {
+   "id": "psych",
+   "type": "kinetic",
+   "props": {
+    "icon": "brain",
+    "lines": [
+     "Most businesses fight for *every* customer.",
+     "Costco gets paid *in advance.*",
+     "You paid $65... so you *come back.*"
+    ]
+   },
+   "beats": [
+    "Think about that. Most businesses fight for every customer, every month.",
+    "Costco gets paid in advance, by people who are happy to come back.",
+    "And there's a psychological trick too. Once you've paid sixty five dollars to get in, you want your money's worth. So you drive past other stores, and go to Costco instead."
+   ]
+  },
+  {
+   "id": "ch2",
+   "type": "chapter",
+   "props": {
+    "num": 2,
+    "title": "The 14% Rule",
+    "icon": "percent"
+   },
+   "beats": [
+    "Part two. The fourteen percent rule."
+   ]
+  },
+  {
+   "id": "markup",
+   "type": "receipt",
+   "props": {
+    "cost": 100,
+    "costco": 114,
+    "other": 130,
+    "otherLabel": "Typical retailer*",
+    "note": "*illustrative example"
+   },
+   "beats": [
+    "Costco has a famous rule. It limits its markup to around fourteen percent on brand name products, and fifteen percent on its own brand.",
+    "So if a product costs Costco one hundred dollars, you pay about one hundred and fourteen.",
+    "Plenty of retailers mark up a lot more than that."
+   ]
+  },
+  {
+   "id": "why",
+   "type": "kinetic",
+   "props": {
+    "icon": "shield",
+    "lines": [
+     "Why limit your *own* profits?",
+     "Low prices make the *membership* worth it.",
+     "No deals → no renewals → *no machine.*"
+    ]
+   },
+   "beats": [
+    "So why would a company limit its own profits on purpose?",
+    "Because the low prices are what make the membership worth paying for.",
+    "If prices ever stopped feeling like a deal, people would stop renewing. And the whole machine would break."
+   ]
+  },
+  {
+   "id": "ch3",
+   "type": "chapter",
+   "props": {
+    "num": 3,
+    "title": "Less Choice, More Power",
+    "icon": "boxes"
+   },
+   "beats": [
+    "Part three. Less choice, more power."
+   ]
+  },
+  {
+   "id": "skus",
+   "type": "grid",
+   "props": {
+    "leftLabel": "Typical supermarket",
+    "leftValue": "~30,000 products",
+    "leftCount": 300,
+    "rightLabel": "Costco",
+    "rightValue": "~4,000 products",
+    "rightCount": 40,
+    "unit": "1 square = 100 products"
+   },
+   "beats": [
+    "A typical American supermarket carries around thirty thousand different products.",
+    "Costco carries about four thousand."
+   ]
+  },
+  {
+   "id": "power",
+   "type": "kinetic",
+   "props": {
+    "icon": "truck",
+    "lines": [
+     "A weakness? No. A *weapon.*",
+     "Fewer products → *enormous* orders.",
+     "84 million members = prices *nobody else* gets."
+    ]
+   },
+   "beats": [
+    "That sounds like a weakness. But it's actually a weapon.",
+    "With fewer products, Costco buys each one in enormous quantities.",
+    "And when you're buying for eighty four million members, suppliers give you prices that nobody else can get."
+   ]
+  },
+  {
+   "id": "simple",
+   "type": "list",
+   "props": {
+    "title": "Fewer products means...",
+    "items": [
+     [
+      "package",
+      "Products arrive on pallets"
+     ],
+     [
+      "megaphone",
+      "No decoration, little advertising"
+     ],
+     [
+      "warehouse",
+      "The store IS the warehouse"
+     ],
+     [
+      "zap",
+      "Savings go back into prices"
+     ]
+    ],
+    "at": [
+     1,
+     2,
+     3,
+     [
+      3,
+      0.55
+     ]
+    ]
+   },
+   "beats": [
+    "Fewer products also makes everything simpler.",
+    "Products arrive on pallets and go straight onto the floor.",
+    "There's no fancy decoration, and very little advertising.",
+    "The store is the warehouse. And every dollar saved goes back into lower prices."
+   ]
+  },
+  {
+   "id": "staff",
+   "type": "kinetic",
+   "props": {
+    "icon": "users",
+    "lines": [
+     "Workers paid *above average.*",
+     "Less turnover → *faster* stores.",
+     "Happy staff = *happy members.*"
+    ]
+   },
+   "beats": [
+    "Costco also does something many retailers avoid. It's known for paying its workers well above the retail average.",
+    "That sounds expensive. But it means people stay longer, work faster, and need less training.",
+    "And happy employees make happy members. Which, once again, means more renewals."
+   ]
+  },
+  {
+   "id": "ch4",
+   "type": "chapter",
+   "props": {
+    "num": 4,
+    "title": "Kirkland Signature",
+    "icon": "tag"
+   },
+   "beats": [
+    "Part four. Kirkland Signature."
+   ]
+  },
+  {
+   "id": "kirkland",
+   "type": "bars",
+   "props": {
+    "title": "Yearly sales",
+    "items": [
+     {
+      "label": "Kirkland Signature",
+      "value": 86,
+      "display": "~$86B*",
+      "color": "accent"
+     },
+     {
+      "label": "Nike (whole company)",
+      "value": 50,
+      "display": "< $52B",
+      "color": "muted"
+     }
+    ],
+    "note": "*reported estimate",
+    "at": [
+     [
+      1,
+      0.1
+     ],
+     [
+      2,
+      0.2
+     ]
+    ]
+   },
+   "beats": [
+    "Then there's Kirkland Signature, Costco's own brand.",
+    "It reportedly sells around eighty six billion dollars worth of products a year.",
+    "That's more than the entire yearly sales of Nike."
+   ]
+  },
+  {
+   "id": "kirkland2",
+   "type": "kinetic",
+   "props": {
+    "icon": "coffee",
+    "lines": [
+     "Costco controls the *quality.*",
+     "Earns a bit *more* per item.",
+     "Some Kirkland coffee? *Roasted by Starbucks.*"
+    ]
+   },
+   "beats": [
+    "Kirkland lets Costco control the quality, and earn a little more on each item, while still selling for less than the big brands.",
+    "And some of it is made by the big brands themselves. Some Kirkland coffee is roasted by Starbucks, and it says so right on the bag."
+   ]
+  },
+  {
+   "id": "ch5",
+   "type": "chapter",
+   "props": {
+    "num": 5,
+    "title": "Sell First, Pay Later",
+    "icon": "clock"
+   },
+   "beats": [
+    "Part five. Sell first, pay later."
+   ]
+  },
+  {
+   "id": "float",
+   "type": "timeline",
+   "props": {
+    "points": [
+     {
+      "day": 0,
+      "label": "Product arrives",
+      "icon": "truck"
+     },
+     {
+      "day": 12,
+      "label": "You buy it",
+      "icon": "cart",
+      "color": "green"
+     },
+     {
+      "day": 30,
+      "label": "Costco pays supplier",
+      "icon": "dollar",
+      "color": "accent"
+     }
+    ],
+    "gapLabel": "Costco holds your cash",
+    "note": "illustrative example"
+   },
+   "beats": [
+    "Here's one of Costco's cleverest tricks.",
+    "Because its products sell so fast, Costco often sells an item to you before it has even paid the supplier for it.",
+    "Imagine a supplier gives Costco thirty days to pay. If the item sells in twelve days, Costco is holding your money for more than two weeks.",
+    "Multiply that across almost three hundred billion dollars of sales, and suppliers are basically helping fund Costco's stores."
+   ]
+  },
+  {
+   "id": "ch6",
+   "type": "chapter",
+   "props": {
+    "num": 6,
+    "title": "The Bait",
+    "icon": "chicken"
+   },
+   "beats": [
+    "Part six. The bait."
+   ]
+  },
+  {
+   "id": "bait",
+   "type": "pricetag",
+   "props": {
+    "icon": "chicken",
+    "price": "$4.99",
+    "label": "Rotisserie chicken",
+    "yearFrom": 2009,
+    "yearTo": 2026,
+    "loss": true,
+    "notes": [
+     {
+      "beat": 0,
+      "kind": "counter",
+      "delay": 20
+     },
+     {
+      "beat": 1,
+      "text": "Reported loss: tens of millions / year",
+      "color": "red"
+     },
+     {
+      "beat": 2,
+      "stamp": "BAIT"
+     },
+     {
+      "beat": 3,
+      "text": "Always at the back of the store",
+      "color": "accent"
+     }
+    ]
+   },
+   "beats": [
+    "Now, back to that hot dog. And the famous four ninety nine rotisserie chicken.",
+    "Costco reportedly loses tens of millions of dollars a year on the chicken alone.",
+    "But these deals aren't there to make money. They're there to bring you in.",
+    "Ever noticed the chicken is usually at the very back of the store? To reach it, you walk past thousands of other products."
+   ]
+  },
+  {
+   "id": "quote",
+   "type": "quote",
+   "props": {
+    "quote": "If you raise the [effing] hot dog, I will kill you. Figure it out.",
+    "author": "Jim Sinegal, Costco co-founder",
+    "note": "as reported",
+    "setup": "CEO: “Can we raise the hot dog price?”",
+    "after": "Price today: still $1.50"
+   },
+   "beats": [
+    "The hot dog price is so sacred, that when a later CEO, Craig Jelinek, suggested raising it, co-founder Jim Sinegal reportedly told him:",
+    "If you raise the effing hot dog, I will kill you. Figure it out.",
+    "So he figured it out. And the price never changed."
+   ]
+  },
+  {
+   "id": "gas",
+   "type": "kinetic",
+   "props": {
+    "icon": "fuel",
+    "lines": [
+     "Cheap gas = another *magnet.*",
+     "Members only.",
+     "Your card feels *worth it* again."
+    ]
+   },
+   "beats": [
+    "Costco uses the same trick with gas. Its gas stations are often cheaper than the ones nearby.",
+    "And only members can fill up. So every time you save a few dollars on gas, you're reminded that your membership card is worth keeping."
+   ]
+  },
+  {
+   "id": "ch7",
+   "type": "chapter",
+   "props": {
+    "num": 7,
+    "title": "The Loyalty Loop",
+    "icon": "repeat"
+   },
+   "beats": [
+    "Part seven. The loyalty loop."
+   ]
+  },
+  {
+   "id": "exec",
+   "type": "bignum",
+   "props": {
+    "value": 2,
+    "suffix": "%",
+    "label": "back with Executive membership",
+    "sub": "$130 / year",
+    "sub2": "≈ 3/4 of Costco's sales",
+    "icon": "crown",
+    "at": {
+     "num": 1,
+     "sub": 0,
+     "sub2": 2
+    }
+   },
+   "beats": [
+    "Finally, there's the Executive membership. It costs one hundred and thirty dollars a year, double the basic one.",
+    "But it gives you two percent back on most purchases. So the more you spend, the more it pays for itself.",
+    "And Executive members now make up about three quarters of all of Costco's sales."
+   ]
+  },
+  {
+   "id": "flywheel",
+   "type": "flywheel",
+   "props": {
+    "center": "Membership fees = profit",
+    "nodes": [
+     "Low prices",
+     "More members",
+     "Huge buying power",
+     "Even lower prices"
+    ]
+   },
+   "beats": [
+    "Put it all together, and you get a machine.",
+    "Low prices attract more members.",
+    "More members give Costco more buying power.",
+    "More buying power means even lower prices.",
+    "And the membership fees turn all of it into profit."
+   ]
+  },
+  {
+   "id": "ch8",
+   "type": "chapter",
+   "props": {
+    "num": 8,
+    "title": "The Weak Spot",
+    "icon": "alert"
+   },
+   "beats": [
+    "Part eight. The weak spot."
+   ]
+  },
+  {
+   "id": "risk",
+   "type": "kinetic",
+   "props": {
+    "icon": "alert",
+    "lines": [
+     "Everything depends on *trust.*",
+     "Prices creep up → renewals *drop.*",
+     "That's why Costco *protects* its prices."
+    ]
+   },
+   "beats": [
+    "So does this machine have a weak spot? It does. The whole model depends on one thing: trust.",
+    "If members ever felt that Costco was quietly raising prices, renewals would drop. And most of the profit would go with them.",
+    "That's why Costco protects its low prices so aggressively, even when Wall Street wants bigger margins."
+   ]
+  },
+  {
+   "id": "prime",
+   "type": "list",
+   "props": {
+    "title": "Get paid first. Deliver later.",
+    "items": [
+     [
+      "card",
+      "Costco membership"
+     ],
+     [
+      "package",
+      "Amazon Prime"
+     ],
+     [
+      "sparkles",
+      "Feel smart for paying"
+     ]
+    ],
+    "at": [
+     [
+      0,
+      0.1
+     ],
+     [
+      0,
+      0.5
+     ],
+     2
+    ]
+   },
+   "beats": [
+    "And Costco isn't alone. Amazon Prime works in a very similar way.",
+    "You pay up front, and then you feel like you should use it as much as possible.",
+    "It's one of the most powerful ideas in business. Get paid before you deliver, and make customers feel smart for paying."
+   ]
+  },
+  {
+   "id": "conclusion",
+   "type": "kinetic",
+   "props": {
+    "lines": [
+     "Costco isn't really a *store.*",
+     "It's a *subscription business.*",
+     "The groceries are just *the reason you pay.*",
+     "They sell a *reason to come back.*"
+    ]
+   },
+   "beats": [
+    "So Costco isn't really a store that sells groceries.",
+    "It's a subscription business.",
+    "And the groceries are just the reason you keep paying.",
+    "And that's the real lesson. The best businesses don't just sell products. They sell you a reason to come back."
+   ]
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "props": {
+    "line1": "How do companies *really* make money?",
+    "cta": "SUBSCRIBE"
+   },
+   "beats": [
+    "If you want to see how other famous companies secretly make their money, subscribe.",
+    "And tell me in the comments which company you want me to break down next.",
+    "Next time, we'll break down another business that's hiding its real money maker in plain sight."
+   ]
+  },
+  {
+   "id": "endscreen",
+   "type": "endscreen",
+   "props": {
+    "seconds": 16
+   },
+   "beats": []
+  }
+ ]
+}

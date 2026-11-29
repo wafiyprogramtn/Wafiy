@@ -1,0 +1,6 @@
+.venv/
+models/
+video/node_modules/
+episodes/*/build/
+previews/
+video/src/data/timeline.json
